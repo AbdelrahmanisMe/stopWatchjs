@@ -2,6 +2,10 @@ body{
     margin:0;
     padding: 0;
 }
+body::selection{
+    color: none;
+    background-color: none;
+}
 body.light{
     background-color: white;
     color: black;
